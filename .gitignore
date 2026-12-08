@@ -1,0 +1,16 @@
+# Local/editor files
+.DS_Store
+*.swp
+*.tmp
+.vscode/
+
+# Packet Tracer autosaves/backups - add only intentionally reviewed project files
+*.bak
+*.autosave
+
+# Never commit secret files
+.env
+*.pem
+*.key
+id_rsa
+id_ed25519
